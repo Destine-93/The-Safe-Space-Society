@@ -1,0 +1,12 @@
+{
+  "name": "safe-space-image-convert",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "convert": "node convert-svg.js"
+  },
+  "dependencies": {
+    "glob": "^8.0.3",
+    "sharp": "^0.32.4"
+  }
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Safe Space Society</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Safe Space Society</p>
+          <h1>Retro wellness for Austin neighbors</h1>
+          <p class="hero-text">
+            A nostalgic safe space for emotional healing, creative connection, and
+            feel-good community events in Austin, Texas.
+          </p>
+          <div class="hero-actions">
+            <a href="#safe-space" class="btn btn-primary">Enter the Safe Space</a>
+            <a href="#events" class="btn btn-secondary">Browse Events</a>
+            <button id="nostalgiaToggle" class="btn btn-ghost">Nostalgia Mode</button>
+          </div>
+          <div class="hero-badges">
+            <span>💕 mental health awareness</span>
+            <span>✨ wholesome friendship</span>
+            <span>🌈 nostalgia & joy</span>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="polaroid">
+            <picture>
+              <source srcset="assets/images/hero-wellness-pic.jpg" type="image/jpeg">
+              <img src="assets/images/hero-wellness-pic.jpg" alt="Austin pop-up wellness picnic" />
+            </picture>
+            <p class="photo-label">Austin pop-up wellness picnic</p>
+          </div>
+          <div class="sticker-group">
+            <span class="sticker sticker-heart">safe</span>
+            <span class="sticker sticker-star">joy</span>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="mission-board" id="mission">
+          <div class="section-heading">
+            <span>Our mission</span>
+            <h2>Create caring spaces where neighbors feel seen and supported.</h2>
+          </div>
+          <div class="mission-grid">
+            <article class="mission-card">
+              <h3>Community care</h3>
+              <p>Encourage connection, reduce isolation, and build trust across neighborhoods.</p>
+            </article>
+            <article class="mission-card">
+              <h3>Creative wellness</h3>
+              <p>Inspire emotional wellbeing through nostalgia, art, movement, and play.</p>
+            </article>
+            <article class="mission-card">
+              <h3>Local partnership</h3>
+              <p>Partner with parks, businesses, schools, and centers to host uplifting programs.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="safe-space" id="safe-space">
+          <div class="safe-card">
+            <h2>Interactive safe space</h2>
+            <p>Tap into supportive messages, emotional check-ins, and community encouragement.</p>
+            <button id="toggleSupport" class="btn btn-primary">Show Safe Notes</button>
+            <div id="supportNotes" class="support-notes hidden"></div>
+          </div>
+          <div class="scrapbook-card">
+            <div class="scrapbook-header">Joyful memory board</div>
+            <ul>
+              <li>Outdoor movie nights</li>
+              <li>Retro game socials</li>
+              <li>Wellness cafes & pop-ups</li>
+              <li>Journaling and art workshops</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="event-section" id="events">
+          <div class="section-heading">
+            <span>Events</span>
+            <h2>Feel-good neighborhood gatherings</h2>
+          </div>
+          <div id="eventGrid" class="event-grid"></div>
+        </section>
+
+        <section class="community-grid">
+          <article class="community-card">
+            <picture>
+              <source srcset="assets/images/neighbors-together.jpg" type="image/jpeg">
+              <img class="community-photo" src="assets/images/neighbors-together.jpg" alt="Neighbors together" />
+            </picture>
+            <h3>Support circles</h3>
+            <p>Mentorship and healing groups for men, women, adolescents, and youth.</p>
+          </article>
+          <article class="community-card">
+            <picture>
+              <source srcset="assets/images/volunteering.webp" type="image/webp">
+              <img class="community-photo" src="assets/images/volunteering.webp" alt="Volunteer community" />
+            </picture>
+            <h3>Resource hub</h3>
+            <p>Easy access to local mental health resources and wellness education.</p>
+          </article>
+          <article class="community-card">
+            <picture>
+              <source srcset="assets/images/wellness-board.png" type="image/png">
+              <img class="community-photo" src="assets/images/wellness-board.png" alt="Wellness board" />
+            </picture>
+            <h3>Volunteer joy</h3>
+            <p>Encourage community participation and reinvest event profits back into wellness.</p>
+          </article>
+        </section>
+
+        <section class="cta" id="join">
+          <div>
+            <span>Join us</span>
+            <h2>Help create a softer, kinder Austin.</h2>
+          </div>
+          <button id="joinButton" class="btn btn-secondary">Join the Circle</button>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
